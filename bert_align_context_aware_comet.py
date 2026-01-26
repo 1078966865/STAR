@@ -7,7 +7,7 @@ from wtpsplit import SaT
 
 src_lang = "it"
 tgt_lang = "zh"
-file_path = "/home/ycdong/zz/outputs/it-zh/llama_soupsft.json"
+file_path = ""
 file_lines = open(file_path,"r").readlines()
 
 bleu_sys = []
@@ -156,7 +156,7 @@ for file_line in file_lines:
             })
 
     d_comet_items.extend(context_aware_aligned_sents)
-model_path = "/home/ycdong/comet/wmt22-comet-da/checkpoints/model.ckpt"
+model_path = "wmt22-comet-da/checkpoints/model.ckpt"
 model = load_from_checkpoint(model_path)
 model.enable_context()
 if tgt_lang == "zh":
