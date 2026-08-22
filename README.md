@@ -14,5 +14,9 @@ pip install -e .
 cd bertalign
 python setup.py
 ```
-For testing d-COMET results only, run
-For training, run
+# Usage
+
+For testing d-COMET results only, run `metric_scripts/dCOMET.py`.
+For test STAR only, run `metric_scripts/star.py`.
+
+Our training code is coming soon.
