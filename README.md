@@ -9,7 +9,7 @@ ms-swift==3.10 https://github.com/modelscope/ms-swift
 bertalign https://github.com/bfsujason/bertalign
 # Installation
 ```
-pip install ms-swift==4.53.3
+pip install ms-swift==3.10
 pip install -e .
 cd bertalign
 python setup.py
